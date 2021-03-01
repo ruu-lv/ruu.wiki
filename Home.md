@@ -6,3 +6,5 @@
 ## Useful
 
 * beyond.photos
+* karltayloreducation.com
+* anatomyfilms.com/medium-format-lens-vs-35mm-lens/
